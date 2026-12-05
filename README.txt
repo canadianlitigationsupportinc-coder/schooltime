@@ -1,0 +1,2 @@
+School Time Inc. — Premium static website
+Open index.html after extracting the ZIP. All five pages, CSS, JavaScript and PNG logo are included. Upload the extracted files to a GitHub repository and deploy as a static site on Vercel (no build command). Education photographs are remote Unsplash references and require internet; a fallback displays if they fail. No contact form, backend or npm required.
